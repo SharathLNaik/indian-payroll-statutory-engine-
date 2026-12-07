@@ -1,0 +1,8 @@
+{
+  "name": "Remix Payroll Register Master Processor",
+  "description": "Master payroll register processor with automatic statutory derivations for PF, ESI, PT, and TDS, reconciliation engine, and one-click package export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

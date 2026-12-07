@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      try {
+        if (localStorage.getItem('payroll_theme_mode') === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payroll Register Master Processor</title>
+    <meta name="description" content="Comprehensive payroll processor with Employee Self-Service (ESS) login access for all employees, payslips with QR verification, TDS & tax regime simulator, web clock & biometric attendance tracking, AI HR employee chat (Mitra), New Labour Code 50% wage compliance, and full HR management console." />
+    <meta property="og:title" content="Payroll Register Master Processor" />
+    <meta property="og:description" content="Comprehensive payroll processor with Employee Self-Service (ESS) login access for all employees, payslips with QR verification, TDS & tax regime simulator, web clock & biometric attendance tracking, AI HR employee chat (Mitra), New Labour Code 50% wage compliance, and full HR management console." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
